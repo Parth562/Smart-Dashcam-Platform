@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Video.js base styles */
+@import 'video.js/dist/video-js.css';
+
+/* Leaflet fix — icon images */
+.leaflet-default-icon-path {
+  background-image: url(https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png);
+}
+
+/* Custom scrollbar for event list */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 2px;
+}
+
+/* Timeline cursor */
+.timeline-bar {
+  cursor: crosshair;
+}
+
+/* Video.js player override — remove default big-play-button bg */
+.vjs-big-play-button {
+  background-color: rgba(0, 0, 0, 0.45) !important;
+  border: 2px solid rgba(255, 255, 255, 0.8) !important;
+}
